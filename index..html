@@ -1,0 +1,2641 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>德语口语抽词卡练习 | Sprechen Teil 2</title>
+  <style>
+    :root {
+      --bg-paper: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-soft: #F3EFEA;
+      --border: #E5E0D8;
+      --border-strong: #D4CCC0;
+      --ink: #1E293B;
+      --ink-muted: #556275;
+      --ink-subtle: #8391A2;
+      --primary: #1E293B;
+      --primary-hover: #0F172A;
+      --amber: #D97706;
+      --amber-soft: #FEF3C7;
+      --amber-border: #FCD34D;
+      --amber-text: #92400E;
+      --emerald: #059669;
+      --emerald-soft: #ECFDF5;
+      --emerald-border: #A7F3D0;
+      --emerald-text: #065F46;
+      --rose: #DC2626;
+      --rose-soft: #FEF2F2;
+      --rose-border: #FECACA;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 1px 3px rgba(30, 41, 59, 0.06);
+      --shadow-md: 0 8px 24px -6px rgba(30, 41, 59, 0.09);
+      --shadow-lg: 0 16px 36px -10px rgba(30, 41, 59, 0.13);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-paper);
+      color: var(--ink);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle German tricolor accent bar */
+    .de-accent-bar {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(90deg, #1E293B 0% 33.3%, #B91C1C 33.3% 66.6%, #D97706 66.6% 100%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding: 0 24px;
+      }
+    }
+
+    /* Header */
+    header {
+      padding: 20px 0 14px;
+    }
+
+    .header-top {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 720px) {
+      .header-top {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .brand-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .badge-amber {
+      background: var(--amber-soft);
+      color: var(--amber-text);
+      border: 1px solid var(--amber-border);
+    }
+
+    .badge-slate {
+      background: #F1F5F9;
+      color: var(--ink-muted);
+      border: 1px solid #E2E8F0;
+    }
+
+    .badge-emerald {
+      background: var(--emerald-soft);
+      color: var(--emerald-text);
+      border: 1px solid var(--emerald-border);
+    }
+
+    .badge-orig {
+      background: #EEF2FF;
+      color: #3730A3;
+      border: 1px solid #C7D2FE;
+    }
+
+    .badge-pred {
+      background: #FFFBEB;
+      color: #92400E;
+      border: 1px solid #FDE68A;
+    }
+
+    .badge-new {
+      background: #ECFEFF;
+      color: #155E75;
+      border: 1px solid #A5F3FC;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #0F172A;
+    }
+
+    @media (min-width: 640px) {
+      h1 {
+        font-size: 28px;
+      }
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Mode Switcher */
+    .mode-tabs {
+      display: inline-flex;
+      background: var(--surface);
+      padding: 4px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      align-self: flex-start;
+      flex-wrap: wrap;
+      gap: 2px;
+    }
+
+    .mode-tab {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .mode-tab:hover {
+      color: var(--ink);
+    }
+
+    .mode-tab.active {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.16);
+    }
+
+    /* Progress Overview Bar */
+    .progress-bar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .progress-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .progress-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Buttons */
+    button {
+      font-family: inherit;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      border: 1px solid transparent;
+      text-decoration: none;
+    }
+
+    .btn:active:not(:disabled) {
+      transform: scale(0.985);
+    }
+
+    .btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(30, 41, 59, 0.16);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+    }
+
+    .btn-amber {
+      background: var(--amber);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(217, 119, 6, 0.25);
+    }
+
+    .btn-amber:hover:not(:disabled) {
+      background: #B45309;
+    }
+
+    .btn-emerald {
+      background: var(--emerald);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(5, 150, 105, 0.22);
+    }
+
+    .btn-emerald:hover:not(:disabled) {
+      background: #047857;
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-outline:hover:not(:disabled) {
+      background: var(--surface-soft);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: var(--radius-sm);
+    }
+
+    .btn-ghost:hover:not(:disabled) {
+      background: var(--surface-soft);
+      color: var(--ink);
+    }
+
+    .btn-ghost-danger:hover:not(:disabled) {
+      background: var(--rose-soft);
+      color: var(--rose);
+    }
+
+    .btn-sm {
+      padding: 7px 12px;
+      font-size: 13px;
+      border-radius: 9px;
+    }
+
+    .btn-lg {
+      padding: 13px 22px;
+      font-size: 15px;
+      border-radius: 14px;
+    }
+
+    /* Cards / Panels */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      padding: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .panel {
+        padding: 24px;
+      }
+    }
+
+    /* Start / Empty Session Hero */
+    .hero-card {
+      max-width: 680px;
+      margin: 10px auto 24px;
+      text-align: center;
+      padding: 36px 24px;
+    }
+
+    .hero-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      border: 1px solid var(--amber-border);
+    }
+
+    .hero-card h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #0F172A;
+      margin-bottom: 8px;
+    }
+
+    .hero-card p {
+      font-size: 14px;
+      color: var(--ink-muted);
+      max-width: 480px;
+      margin: 0 auto 22px;
+    }
+
+    /* Session Header & 6-Slot Progress */
+    .session-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .session-header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+    }
+
+    .session-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .session-theme-title {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .session-theme-title h2 {
+      font-size: 18px;
+      font-weight: 800;
+      color: #0F172A;
+    }
+
+    .step-counter {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .six-slot-bar {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+    }
+
+    .slot-btn {
+      height: 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #F1F5F9;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      position: relative;
+    }
+
+    .slot-btn.done {
+      background: var(--amber);
+      border-color: var(--amber);
+    }
+
+    .slot-btn.mastered {
+      background: var(--emerald);
+      border-color: var(--emerald);
+    }
+
+    .slot-btn.current {
+      box-shadow: 0 0 0 2px #FFFFFF, 0 0 0 4px var(--primary);
+    }
+
+    .slot-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    /* 3D Flashcard */
+    .perspective {
+      perspective: 1200px;
+    }
+
+    .card-inner {
+      position: relative;
+      width: 100%;
+      min-height: 360px;
+      transform-style: preserve-3d;
+      transition: transform 0.58s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card-inner.is-flipped {
+      transform: rotateY(180deg);
+    }
+
+    .card-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: var(--surface);
+      border-radius: 22px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+
+    .card-back {
+      transform: rotateY(180deg);
+      border-color: var(--amber-border);
+      overflow-y: auto;
+      cursor: default;
+    }
+
+    @keyframes cardDrawIn {
+      0% {
+        opacity: 0;
+        transform: translateY(14px) scale(0.975);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .animate-draw {
+      animation: cardDrawIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .card-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .front-center {
+      text-align: center;
+      padding: 28px 0;
+      margin: auto 0;
+    }
+
+    .wortkarte-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink-subtle);
+      margin-bottom: 10px;
+    }
+
+    .word-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .front-word {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #0F172A;
+      word-break: break-word;
+    }
+
+    @media (min-width: 640px) {
+      .front-word {
+        font-size: 46px;
+      }
+    }
+
+    .front-hint {
+      margin-top: 18px;
+      font-size: 13px;
+      color: var(--ink-subtle);
+    }
+
+    .front-footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    kbd {
+      display: inline-block;
+      padding: 1px 6px;
+      font-size: 11px;
+      font-weight: 600;
+      font-family: inherit;
+      background: #F1F5F9;
+      border: 1px solid #CBD5E1;
+      border-radius: 5px;
+      color: #475569;
+    }
+
+    /* Speaker Icon Button */
+    .speak-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--bg-paper);
+      color: var(--ink-muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      flex-shrink: 0;
+    }
+
+    .speak-btn:hover {
+      background: var(--amber-soft);
+      color: var(--amber-text);
+      border-color: var(--amber-border);
+    }
+
+    .speak-btn.sm {
+      width: 28px;
+      height: 28px;
+    }
+
+    /* Back face details */
+    .back-header {
+      border-bottom: 1px solid var(--surface-soft);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    .back-word-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px 12px;
+      margin-top: 6px;
+    }
+
+    .back-article {
+      font-size: 20px;
+      font-weight: 800;
+      color: #0F172A;
+    }
+
+    @media (min-width: 640px) {
+      .back-article {
+        font-size: 23px;
+      }
+    }
+
+    .back-zh {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--amber-text);
+    }
+
+    .back-section {
+      margin-bottom: 12px;
+    }
+
+    .back-section-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-subtle);
+      margin-bottom: 6px;
+    }
+
+    .example-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .example-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #0F172A;
+    }
+
+    .tip-box {
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-radius: 11px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: #451A03;
+      line-height: 1.5;
+    }
+
+    .tip-box strong {
+      color: #92400E;
+    }
+
+    .draft-compare-box {
+      background: #EEF2FF;
+      border: 1px solid #C7D2FE;
+      border-radius: 11px;
+      padding: 9px 12px;
+      font-size: 13px;
+      color: #1E1B4B;
+    }
+
+    .back-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--surface-soft);
+      margin-top: auto;
+    }
+
+    @media (min-width: 520px) {
+      .back-actions {
+        grid-template-columns: 1.25fr 1fr;
+      }
+    }
+
+    /* Draft textarea below card */
+    .draft-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+      margin-top: 14px;
+    }
+
+    .draft-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: var(--bg-paper);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 10px 12px;
+      resize: vertical;
+      min-height: 60px;
+      transition: all 0.16s ease;
+    }
+
+    textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(30, 41, 59, 0.08);
+    }
+
+    /* Lock zone */
+    .lock-panel {
+      margin-top: 14px;
+      background: var(--surface-soft);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+      text-align: center;
+    }
+
+    @media (min-width: 580px) {
+      .lock-panel {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    .lock-text {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .lock-sub-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      padding: 0 4px;
+      font-size: 12px;
+      color: var(--ink-subtle);
+    }
+
+    /* Summary View after 6 cards */
+    .summary-header {
+      text-align: center;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--surface-soft);
+      margin-bottom: 18px;
+    }
+
+    .summary-header h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #0F172A;
+      margin-top: 8px;
+    }
+
+    .summary-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .summary-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      background: #FCFBF9;
+    }
+
+    .summary-item.is-mastered {
+      border-color: var(--emerald-border);
+      background: #F6FEF9;
+    }
+
+    .summary-item-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .summary-word {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0F172A;
+    }
+
+    .summary-zh {
+      font-size: 13px;
+      color: var(--amber-text);
+      font-weight: 600;
+      margin-left: 6px;
+    }
+
+    .summary-draft {
+      font-size: 13px;
+      color: #3730A3;
+      background: #EEF2FF;
+      border-radius: 8px;
+      padding: 6px 10px;
+      margin-bottom: 8px;
+    }
+
+    .summary-examples {
+      font-size: 13px;
+      color: var(--ink-muted);
+      padding-left: 16px;
+    }
+
+    .summary-examples li {
+      margin-bottom: 2px;
+    }
+
+    .summary-footer-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+
+    @media (min-width: 520px) {
+      .summary-footer-actions {
+        flex-direction: row;
+        justify-content: center;
+      }
+    }
+
+    /* Manual Selector Mode */
+    .manual-bar {
+      max-width: 720px;
+      margin: 0 auto 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 560px) {
+      .manual-bar {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .manual-bar label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    select, input[type="search"] {
+      width: 100%;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: var(--bg-paper);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    select:focus, input[type="search"]:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: #FFFFFF;
+    }
+
+    /* All Cards List Mode */
+    .list-controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 700px) {
+      .list-controls {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      border: 1px solid var(--border);
+      background: var(--bg-paper);
+      color: var(--ink-muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .filter-pill.active {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
+    }
+
+    .theme-accordion {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      margin-bottom: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .accordion-header {
+      width: 100%;
+      border: none;
+      background: var(--surface);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      text-align: left;
+      transition: background 0.15s ease;
+    }
+
+    .accordion-header:hover {
+      background: #FCFBF9;
+    }
+
+    .accordion-title-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .accordion-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #0F172A;
+    }
+
+    .accordion-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .accordion-body {
+      border-top: 1px solid var(--surface-soft);
+      padding: 14px 18px 18px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 680px) {
+      .accordion-body {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .list-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      background: #FCFBF9;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .list-card.is-mastered {
+      border-color: var(--emerald-border);
+      background: #F6FEF9;
+    }
+
+    .list-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .list-card-word {
+      font-size: 15px;
+      font-weight: 700;
+      color: #0F172A;
+    }
+
+    .list-card-zh {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--amber-text);
+    }
+
+    .list-card-ex {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .list-card-tip {
+      font-size: 12px;
+      color: #78350F;
+      background: #FFFBEB;
+      border-radius: 7px;
+      padding: 5px 8px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: auto;
+      padding: 20px 0 28px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--ink-subtle);
+    }
+
+    /* Toast & Modal */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(12px);
+      background: #0F172A;
+      color: #FFFFFF;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 60;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.45);
+      backdrop-filter: blur(2px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 70;
+    }
+
+    .modal-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      max-width: 380px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal-box h3 {
+      font-size: 17px;
+      font-weight: 800;
+      color: #0F172A;
+      margin-bottom: 8px;
+    }
+
+    .modal-box p {
+      font-size: 14px;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="de-accent-bar"></div>
+
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <div>
+          <div class="brand-meta">
+            <span class="badge badge-amber">Sprechen Teil 2</span>
+            <span class="badge badge-slate">新求精 A1–A2 (16课前)</span>
+          </div>
+          <h1>德语口语抽词卡练习</h1>
+          <p class="subtitle">Fragen formulieren mit Wortkarten · 每次抽取 1 个主题，完成全部 6 题后解锁下一主题</p>
+        </div>
+
+        <nav class="mode-tabs" aria-label="练习模式切换">
+          <button class="mode-tab active" data-mode="random" onclick="switchMode('random')">随机抽主题（6题/组）</button>
+          <button class="mode-tab" data-mode="manual" onclick="switchMode('manual')">手动选主题</button>
+          <button class="mode-tab" data-mode="list" onclick="switchMode('list')">全部词卡清单</button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Global Progress Overview -->
+    <section class="progress-bar-card">
+      <div class="progress-badges">
+        <span id="badge-themes-done" class="badge badge-amber">已完成 0 / 0 个主题</span>
+        <span id="badge-cards-mastered" class="badge badge-emerald">已掌握 0 / 0 张词卡</span>
+      </div>
+      <div class="progress-actions">
+        <button class="btn-ghost btn-ghost-danger" onclick="openResetModal()">重置全部进度</button>
+      </div>
+    </section>
+
+    <main>
+      <!-- Mode 1 & 2: Practice Workspace -->
+      <section id="workspace-section">
+        <!-- Manual selector (visible only in manual mode) -->
+        <div id="manual-selector-bar" class="manual-bar hidden">
+          <label for="manual-theme-select">选择练习主题：</label>
+          <select id="manual-theme-select" onchange="handleManualThemeChange(this.value)"></select>
+        </div>
+
+        <!-- Start Hero (when no active session in random mode) -->
+        <div id="start-hero" class="panel hero-card hidden">
+          <div class="hero-icon">
+            <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+            </svg>
+          </div>
+          <h2 id="hero-title">准备好开始随机抽题了吗？</h2>
+          <p id="hero-desc">系统将随机从未完成的主题中抽取 1 个主题，包含 6 张词卡。完成本主题全部 6 道题后，将解锁下一个随机主题。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+            <button id="hero-start-btn" class="btn btn-primary btn-lg" onclick="startRandomTheme()">开始随机抽题</button>
+          </div>
+        </div>
+
+        <!-- Active 6-Card Session -->
+        <div id="session-container" class="session-wrap hidden">
+          <div class="session-header">
+            <div class="session-title-row">
+              <div class="session-theme-title">
+                <span id="session-tag" class="badge badge-orig">原题</span>
+                <h2 id="session-theme-name">Thema</h2>
+              </div>
+              <span id="session-step-counter" class="step-counter">第 1 / 6 题</span>
+            </div>
+            <div id="six-slot-bar" class="six-slot-bar" aria-label="本轮6题进度"></div>
+          </div>
+
+          <!-- 3D Flip Card -->
+          <div id="card-wrapper" class="perspective">
+            <div id="card-inner" class="card-inner">
+              <!-- Front Face (Strictly No Spoilers) -->
+              <div class="card-face" onclick="flipCard()">
+                <div class="card-top-row">
+                  <span id="front-theme-badge" class="badge badge-slate">Thema</span>
+                  <span id="front-master-badge" class="badge badge-emerald hidden">已掌握</span>
+                </div>
+
+                <div class="front-center">
+                  <div class="wortkarte-label">Wortkarte</div>
+                  <div class="word-row">
+                    <span id="front-word" class="front-word">Wort</span>
+                    <button
+                      type="button"
+                      id="front-speak-btn"
+                      class="speak-btn"
+                      title="朗读德语单词"
+                      aria-label="朗读德语单词"
+                      onclick="event.stopPropagation(); speakCurrentWord();"
+                    >
+                      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14" />
+                      </svg>
+                    </button>
+                  </div>
+                  <p class="front-hint">先在心中或下方输入框写出你的德语提问，再点击卡片翻面查看提示</p>
+                </div>
+
+                <div class="front-footer">
+                  <span>点击卡片或按</span>
+                  <kbd>Space</kbd>
+                  <span>翻转</span>
+                </div>
+              </div>
+
+              <!-- Back Face -->
+              <div class="card-face card-back">
+                <div>
+                  <div class="back-header">
+                    <div class="card-top-row">
+                      <span id="back-theme-badge" class="badge badge-slate">Thema</span>
+                      <button type="button" class="btn-ghost" onclick="flipCard()">翻回正面</button>
+                    </div>
+                    <div class="back-word-row">
+                      <span id="back-article" class="back-article">article</span>
+                      <span id="back-zh" class="back-zh">中文释义</span>
+                    </div>
+                  </div>
+
+                  <div id="back-draft-section" class="back-section hidden">
+                    <div class="back-section-title">你的提问草稿</div>
+                    <div id="back-draft-text" class="draft-compare-box"></div>
+                  </div>
+
+                  <div class="back-section">
+                    <div class="back-section-title">参考提问 (Sie-Form)</div>
+                    <ul id="back-examples" class="example-list"></ul>
+                  </div>
+
+                  <div class="back-section">
+                    <div class="tip-box">
+                      <strong>语法/搭配提示：</strong>
+                      <span id="back-tip"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="back-actions">
+                  <button type="button" class="btn btn-emerald" onclick="completeCurrentCard(true)">标为已掌握 &amp; 下一题</button>
+                  <button type="button" class="btn btn-outline" onclick="completeCurrentCard(false)">下一题（待复习）</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Draft Input -->
+          <div class="draft-panel">
+            <div class="draft-label-row">
+              <label for="draft-textarea">写下你的德语提问（可选，翻面后对比参考例句）</label>
+              <button type="button" class="btn-ghost" onclick="clearCurrentDraft()">清空</button>
+            </div>
+            <textarea
+              id="draft-textarea"
+              placeholder="例如：Haben Sie am Montag eine Mittagspause?"
+              oninput="handleDraftInput(this.value)"
+            ></textarea>
+          </div>
+
+          <!-- Lock / Unlock Next Theme Control -->
+          <div id="lock-panel" class="lock-panel">
+            <div class="lock-text" id="lock-status-text">完成全部 6 题后可继续抽取</div>
+            <button id="btn-next-theme-locked" class="btn btn-primary btn-sm" disabled onclick="startRandomTheme()">
+              还差 6 题解锁下一主题
+            </button>
+          </div>
+
+          <div class="lock-sub-row">
+            <span>快捷键：<kbd>Space</kbd> 翻卡 · <kbd>←</kbd> / <kbd>→</kbd> 切换本轮题目</span>
+            <button id="btn-reroll-link" type="button" class="btn-ghost" onclick="openRerollModal()">
+              重新抽换（需二次确认）
+            </button>
+          </div>
+        </div>
+
+        <!-- Theme Complete Summary -->
+        <div id="summary-container" class="session-wrap hidden">
+          <div class="panel">
+            <div class="summary-header">
+              <span class="badge badge-emerald">已完成本主题全部 6 题</span>
+              <h2 id="summary-theme-title">本主题完成回顾</h2>
+              <p id="summary-subtitle" class="subtitle" style="margin-top:4px;"></p>
+            </div>
+
+            <div id="summary-list" class="summary-list"></div>
+
+            <div class="summary-footer-actions">
+              <button id="summary-next-btn" class="btn btn-amber btn-lg" onclick="handleNextAfterSummary()">
+                🎲 抽取下一个随机主题
+              </button>
+              <button class="btn btn-outline btn-lg" onclick="replayCurrentTheme()">
+                再练一遍本主题
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mode 3: All Cards List -->
+      <section id="list-section" class="hidden">
+        <div class="list-controls">
+          <div class="filter-pills" id="list-filter-pills">
+            <button class="filter-pill active" data-cat="all" onclick="setListFilter('all')">全部</button>
+            <button class="filter-pill" data-cat="original" onclick="setListFilter('original')">原题 a–f</button>
+            <button class="filter-pill" data-cat="predicted" onclick="setListFilter('predicted')">原有预测</button>
+            <button class="filter-pill" data-cat="new" onclick="setListFilter('new')">新增预测</button>
+          </div>
+          <div style="min-width:220px;">
+            <input type="search" id="list-search" placeholder="搜索德语词、主题或中文..." oninput="renderListView()" />
+          </div>
+        </div>
+        <div id="list-container"></div>
+      </section>
+    </main>
+
+    <footer>
+      所有进度与草稿自动保存在当前浏览器本地（localStorage），无需联网即可流畅复习。
+    </footer>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Confirm Modal -->
+  <div id="confirm-modal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <h3 id="modal-title">确认操作</h3>
+      <p id="modal-desc"></p>
+      <div class="modal-actions">
+        <button class="btn btn-outline btn-sm" onclick="closeModal()">取消</button>
+        <button id="modal-confirm-btn" class="btn btn-primary btn-sm">确定</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Complete dataset: 23 themes × 6 cards = 138 cards
+    const THEME_DATA = [
+      // 分组一：原题练习 a–f（6 个主题，36 张）
+      {
+        id: 'orig-a', group: 'original', tag: '原题 · a', name: 'Thema: Wohnen',
+        cards: [
+          { id: 'a-1', word: 'Bilder', article: 'die Bilder (Pl.)', zh: '画；照片（复数）',
+            examples: ['Haben Sie Bilder in Ihrer Wohnung?', 'Wie viele Bilder hängen an der Wand?'],
+            tip: '复数名词不加不定冠词。挂画到墙上用 hängen + an die Wand（动四），挂在墙上用 an der Wand（静三）。' },
+          { id: 'a-2', word: 'Miete', article: 'die Miete, -n', zh: '房租',
+            examples: ['Wie hoch ist Ihre Miete?', 'Zahlen Sie die Miete monatlich?'],
+            tip: '形容房租高低用 hoch / niedrig，不用 groß / klein。' },
+          { id: 'a-3', word: 'Straße', article: 'die Straße, -n', zh: '街道',
+            examples: ['Wie heißt Ihre Straße?', 'Ist die Straße hier ruhig oder laut?'],
+            tip: '“住在某条街上”用介词 in：Ich wohne in der Bahnhofstraße。' },
+          { id: 'a-4', word: 'Balkon', article: 'der Balkon, -e / -s', zh: '阳台',
+            examples: ['Hat Ihre Wohnung einen Balkon?', 'Frühstücken Sie gern auf dem Balkon?'],
+            tip: 'haben 后接阳性第四格 einen Balkon；在阳台上用 auf dem Balkon（静三）。' },
+          { id: 'a-5', word: 'Küche', article: 'die Küche, -n', zh: '厨房',
+            examples: ['Ist Ihre Küche groß?', 'Kochen Sie gern in Ihrer Küche?'],
+            tip: '在厨房里用 in der Küche（静三）；走进厨房用 in die Küche（动四）。' },
+          { id: 'a-6', word: 'Zimmer', article: 'das Zimmer, -', zh: '房间',
+            examples: ['Wie viele Zimmer hat Ihre Wohnung?', 'Gefällt Ihnen Ihr Zimmer?'],
+            tip: 'gefallen 后接第三格（Dativ），敬语为 Ihnen。' }
+        ]
+      },
+      {
+        id: 'orig-b', group: 'original', tag: '原题 · b', name: 'Thema: Essen und Trinken',
+        cards: [
+          { id: 'b-1', word: 'Fisch', article: 'der Fisch, -e', zh: '鱼；鱼肉',
+            examples: ['Essen Sie gern Fisch?', 'Mögen Sie Fisch?'],
+            tip: '表达喜欢吃用 essen + gern 或 mögen + 名词；mögen 一般不直接带动词原形。' },
+          { id: 'b-2', word: 'Restaurant', article: 'das Restaurant, -s', zh: '餐厅',
+            examples: ['Gehen Sie oft ins Restaurant?', 'Welches Restaurant gefällt Ihnen am besten?'],
+            tip: '去餐厅用 ins Restaurant（动四）；在餐厅里用 im Restaurant（静三）。' },
+          { id: 'b-3', word: 'Kartoffel', article: 'die Kartoffel, -n', zh: '土豆',
+            examples: ['Essen Sie gern Kartoffeln?', 'Wie bereiten Sie Kartoffeln am liebsten zu?'],
+            tip: '泛指喜欢吃某种食物时常用复数 Kartoffeln。' },
+          { id: 'b-4', word: 'Obst', article: 'das Obst, o. Pl.', zh: '水果（总称）',
+            examples: ['Essen Sie jeden Tag Obst?', 'Welches Obst mögen Sie am liebsten?'],
+            tip: 'das Obst 为不可数名词，通常无复数，不加不定冠词。' },
+          { id: 'b-5', word: 'Abendessen', article: 'das Abendessen, -', zh: '晚餐',
+            examples: ['Wann essen Sie normalerweise zu Abend?', 'Was gibt es heute zum Abendessen?'],
+            tip: '固定搭配：zum Abendessen（作为晚餐）；动词短语 zu Abend essen。' },
+          { id: 'b-6', word: 'Getränk', article: 'das Getränk, -e', zh: '饮料',
+            examples: ['Welches Getränk mögen Sie am liebsten?', 'Was möchten Sie als Getränk bestellen?'],
+            tip: '点餐表达“想要”用 möchten，礼貌又地道。' }
+        ]
+      },
+      {
+        id: 'orig-c', group: 'original', tag: '原题 · c', name: 'Thema: Freunde',
+        cards: [
+          { id: 'c-1', word: 'Wochenende', article: 'das Wochenende, -n', zh: '周末',
+            examples: ['Was machen Sie am Wochenende?', 'Treffen Sie Ihre Freunde oft am Wochenende?'],
+            tip: '“在周末”固定用介词 am（an dem）：am Wochenende。' },
+          { id: 'c-2', word: 'Ausflug', article: 'der Ausflug, -¨e', zh: '郊游；短途旅行',
+            examples: ['Machen Sie gern einen Ausflug mit Freunden?', 'Wohin haben Sie Ihren letzten Ausflug gemacht?'],
+            tip: '固定搭配：einen Ausflug machen，尽量避免生硬的 *zum Ausflug fahren。' },
+          { id: 'c-3', word: 'Restaurant', article: 'das Restaurant, -s', zh: '餐厅',
+            examples: ['Essen Sie mit Ihren Freunden oft im Restaurant?', 'Können Sie mir ein gutes Restaurant empfehlen?'],
+            tip: 'empfehlen 支配“人三物四”：mir (D.) + ein gutes Restaurant (A.)。' },
+          { id: 'c-4', word: 'Geburtstag', article: 'der Geburtstag, -e', zh: '生日',
+            examples: ['Wann haben Sie Geburtstag?', 'Feiern Sie Ihren Geburtstag mit Freunden?'],
+            tip: '问生日：Wann haben Sie Geburtstag?；祝贺用 gratulieren + D. + zum Geburtstag。' },
+          { id: 'c-5', word: 'Reise', article: 'die Reise, -n', zh: '旅行',
+            examples: ['Machen Sie oft eine Reise mit Freunden?', 'Wohin geht Ihre nächste Reise?'],
+            tip: '固定搭配：eine Reise machen；去某地用 nach + 地名。' },
+          { id: 'c-6', word: 'Sprachkurs', article: 'der Sprachkurs, -e', zh: '语言班',
+            examples: ['Haben Sie Freunde im Sprachkurs kennengelernt?', 'Wie finden Sie Ihren Sprachkurs?'],
+            tip: '在语言班用 im Sprachkurs（静三）。认识某人用 kennenlernen。' }
+        ]
+      },
+      {
+        id: 'orig-d', group: 'original', tag: '原题 · d', name: 'Thema: Tagesablauf',
+        cards: [
+          { id: 'd-1', word: 'Mittagspause', article: 'die Mittagspause, -n', zh: '午休',
+            examples: ['Haben Sie am Montag eine Mittagspause?', 'Wann machen Sie Mittagspause?'],
+            tip: '阴性可数名词，问“有午休吗”可加不定冠词 eine，或用 Mittagspause machen。' },
+          { id: 'd-2', word: 'Fernsehen', article: 'das Fernsehen, o. Pl.', zh: '电视（节目）',
+            examples: ['Sehen Sie gern fern?', 'Gehört Fernsehen zu Ihrem Tagesablauf?'],
+            tip: '可分动词 fernsehen（Sehen Sie ... fern?）；名词 Fernsehen 首字母必须大写。' },
+          { id: 'd-3', word: 'Sprachkurs', article: 'der Sprachkurs, -e', zh: '语言班',
+            examples: ['Wann machen Sie Ihre Hausaufgaben für den Sprachkurs?', 'Wie lange dauert Ihr Sprachkurs pro Tag?'],
+            tip: '“语言班作业”应说 Hausaufgaben für den Sprachkurs 或 Sprachkurs-Hausaufgaben。' },
+          { id: 'd-4', word: 'Frühstück', article: 'das Frühstück, -e', zh: '早餐',
+            examples: ['Wann frühstücken Sie normalerweise?', 'Was essen Sie meistens zum Frühstück?'],
+            tip: '口语常用动词 frühstücken；名词 Frühstück 首字母必须大写。' },
+          { id: 'd-5', word: 'Abend', article: 'der Abend, -e', zh: '晚上',
+            examples: ['Was machen Sie oft am Abend?', 'Wie verbringen Sie normalerweise Ihren Abend?'],
+            tip: '在晚上用 am Abend，或用频率副词 abends。' },
+          { id: 'd-6', word: 'Bett', article: 'das Bett, -en', zh: '床',
+            examples: ['Wann gehen Sie normalerweise ins Bett?', 'Um wie viel Uhr stehen Sie aus dem Bett auf?'],
+            tip: '固定搭配：ins Bett gehen（in das，动四）。' }
+        ]
+      },
+      {
+        id: 'orig-e', group: 'original', tag: '原题 · e', name: 'Thema: Urlaub',
+        cards: [
+          { id: 'e-1', word: 'Hotel', article: 'das Hotel, -s', zh: '酒店；宾馆',
+            examples: ['Welches Hotel gefällt Ihnen am besten?', 'In welchem Hotel übernachten Sie im Urlaub?'],
+            tip: 'gefallen 支配第三格（Dativ），敬语为 Ihnen。不要用 *mögen ... am besten。' },
+          { id: 'e-2', word: 'Meer', article: 'das Meer, -e', zh: '海；大海',
+            examples: ['Fahren Sie im Urlaub gern ans Meer?', 'Machen Sie lieber Urlaub am Meer oder in den Bergen?'],
+            tip: '去海边用 ans Meer（动四），在海边用 am Meer（静三），在假期里用 im Urlaub。' },
+          { id: 'e-3', word: 'Auto', article: 'das Auto, -s', zh: '汽车',
+            examples: ['Fahren Sie mit dem Auto in den Urlaub?', 'Machen Sie im Urlaub Ausflüge mit dem Auto?'],
+            tip: '交通方式 mit dem Auto（mit + D.）；去度假用 in den Urlaub fahren。' },
+          { id: 'e-4', word: 'Reisebüro', article: 'das Reisebüro, -s', zh: '旅行社',
+            examples: ['Buchen Sie Ihren Urlaub im Reisebüro?', 'Gehen Sie für den Urlaub ins Reisebüro?'],
+            tip: '在旅行社预订用 im Reisebüro（静三）；去旅行社用 ins Reisebüro（动四）。' },
+          { id: 'e-5', word: 'Flugzeug', article: 'das Flugzeug, -e', zh: '飞机',
+            examples: ['Fliegen Sie in den Urlaub?', 'Fliegen Sie lieber mit dem Flugzeug oder fahren Sie mit dem Zug?'],
+            tip: '坐飞机直接用动词 fliegen 最地道，尽量少用 *mit dem Flugzeug fahren。' },
+          { id: 'e-6', word: 'Ausland', article: 'das Ausland, o. Pl.', zh: '国外；外国',
+            examples: ['Fahren Sie im Urlaub ins Ausland?', 'Verbringen Sie Ihren Urlaub gern im Ausland?'],
+            tip: '去国外固定用 ins Ausland（动四），不用 *zum Ausland；在国外用 im Ausland。' }
+        ]
+      },
+      {
+        id: 'orig-f', group: 'original', tag: '原题 · f', name: 'Thema: Verkehr',
+        cards: [
+          { id: 'f-1', word: 'Urlaub', article: 'der Urlaub, -e', zh: '假期；休假',
+            examples: ['Mit welchem Verkehrsmittel fahren Sie in den Urlaub?', 'Wie fahren Sie im Urlaub?'],
+            tip: 'mit 支配第三格，用 mit welchem Verkehrsmittel；去度假必须加介词 in den Urlaub。' },
+          { id: 'f-2', word: 'Fahrrad', article: 'das Fahrrad, -¨er', zh: '自行车',
+            examples: ['Fahren Sie oft mit dem Fahrrad ins Büro?', 'Fahren Sie mit dem Fahrrad, wenn Sie zur Arbeit gehen?'],
+            tip: 'Fahrrad 是名词，骑车须用动词 fahren。重复/习惯“当……时”用 wenn（动词放句末）。' },
+          { id: 'f-3', word: 'U-Bahn', article: 'die U-Bahn, -en', zh: '地铁',
+            examples: ['Wissen Sie, wann die nächste U-Bahn kommt?', 'Wie oft fährt die U-Bahn hier?'],
+            tip: 'wann 引导间接疑问句，变位动词放句末；等车进站用 kommt，发车班次用 fährt。' },
+          { id: 'f-4', word: 'Arbeit', article: 'die Arbeit, -en', zh: '工作',
+            examples: ['Wie kommen Sie zur Arbeit?', 'Wie lange brauchen Sie zur Arbeit?'],
+            tip: '问“怎么去上班”最地道的是 Wie kommen Sie zur Arbeit? 或 Wie fahren Sie zur Arbeit?。' },
+          { id: 'f-5', word: 'Zug', article: 'der Zug, -¨e', zh: '火车',
+            examples: ['Fahren Sie gern mit dem Zug ins Ausland?', 'Möchten Sie mit dem Zug reisen?'],
+            tip: 'mögen 不直接带动词原形；“喜欢做某事”用动词 + gern，“想要”用 möchten。' },
+          { id: 'f-6', word: 'Fahrkarte', article: 'die Fahrkarte, -n', zh: '车票',
+            examples: ['Haben Sie schon eine Fahrkarte gekauft?', 'Wo kann man hier eine Fahrkarte kaufen?'],
+            tip: 'die Fahrkarte 为单数可数名词，不能光秃秃出现，需加冠词 eine / die / Ihre。' }
+        ]
+      },
+
+      // 分组二：原有预测主题（7 个主题，42 张）
+      {
+        id: 'pred-einkaufen', group: 'predicted', tag: '预测 · L4', name: 'Thema: Einkaufen & Preise',
+        cards: [
+          { id: 'p1-1', word: 'Supermarkt', article: 'der Supermarkt, -¨e', zh: '超市',
+            examples: ['Kaufen Sie normalerweise im Supermarkt ein?', 'Wo ist der nächste Supermarkt?'],
+            tip: 'einkaufen 为可分动词；在超市里用 im Supermarkt（静三）。' },
+          { id: 'p1-2', word: 'Angebot', article: 'das Angebot, -e', zh: '特价；供应',
+            examples: ['Gibt es heute ein gutes Angebot?', 'Kaufen Sie oft Sachen im Angebot?'],
+            tip: '固定搭配：im Angebot sein（打折/特价中）。' },
+          { id: 'p1-3', word: 'Euro', article: 'der Euro, -s / -', zh: '欧元',
+            examples: ['Wie viel Euro kostet das Buch?', 'Haben Sie vielleicht zehn Euro dabei?'],
+            tip: '货币单位后接数字时通常不加词尾 -s：zehn Euro。' },
+          { id: 'p1-4', word: 'Flasche', article: 'die Flasche, -n', zh: '瓶子',
+            examples: ['Möchten Sie eine Flasche Mineralwasser?', 'Was kostet eine Flasche Wein?'],
+            tip: '量词结构：eine Flasche + 名词（eine Flasche Saft / Wein）。' },
+          { id: 'p1-5', word: 'bezahlen', article: 'bezahlen (bezahlt, bezahlte, hat bezahlt)', zh: '付款；结账',
+            examples: ['Kann ich hier mit Karte bezahlen?', 'Zahlen Sie bar oder mit Kreditkarte?'],
+            tip: 'bezahlen 是不可分动词，过去分词无 ge-（hat bezahlt）。' },
+          { id: 'p1-6', word: 'zu teuer', article: 'zu teuer (Adj.)', zh: '太贵了',
+            examples: ['Finden Sie die Miete hier zu teuer?', 'Ist das Angebot nicht zu teuer?'],
+            tip: 'zu + 形容词表示“太……（超出合理范围）”。' }
+        ]
+      },
+      {
+        id: 'pred-termine', group: 'predicted', tag: '预测 · L5', name: 'Thema: Termine & Zeit',
+        cards: [
+          { id: 'p2-1', word: 'Uhrzeit', article: 'die Uhrzeit, -en', zh: '钟点；时刻',
+            examples: ['Welche Uhrzeit passt Ihnen gut?', 'Wissen Sie, wie spät es ist?'],
+            tip: '问时间是否合适用 passen + Dativ（Ihnen）。' },
+          { id: 'p2-2', word: 'Montag', article: 'der Montag, -e', zh: '星期一',
+            examples: ['Haben Sie am Montag Zeit?', 'Geht es am Montag um neun Uhr?'],
+            tip: '星期前固定用介词 am（am Montag）；具体时刻前用 um（um neun Uhr）。' },
+          { id: 'p2-3', word: 'verschieben', article: 'verschieben (verschiebt, verschob, hat verschoben)', zh: '推迟；改期',
+            examples: ['Können wir den Termin auf Freitag verschieben?', 'Müssen wir das Treffen verschieben?'],
+            tip: '固定搭配：einen Termin auf + 星期（A.）verschieben。' },
+          { id: 'p2-4', word: 'pünktlich', article: 'pünktlich (Adj./Adv.)', zh: '准时的',
+            examples: ['Sind Sie meistens pünktlich?', 'Kommt der Zug heute pünktlich an?'],
+            tip: '注意可分动词 ankommen 的框形结构：Kommt ... pünktlich an?。' },
+          { id: 'p2-5', word: 'frei', article: 'frei (Adj.)', zh: '空闲的；免费的',
+            examples: ['Haben Sie morgen Nachmittag frei?', 'Ist dieser Platz hier noch frei?'],
+            tip: '询问是否有空：Haben Sie ... frei? 或可分动词 freihaben。' },
+          { id: 'p2-6', word: 'anrufen', article: 'anrufen (ruft an, rief an, hat angerufen)', zh: '打电话',
+            examples: ['Wann soll ich Sie anrufen?', 'Können Sie mich morgen anrufen?'],
+            tip: 'anrufen 为可分动词，支配第四格（A.）：jn. anrufen（mich / Sie）。' }
+        ]
+      },
+      {
+        id: 'pred-familie', group: 'predicted', tag: '预测 · L3/L9', name: 'Thema: Familie & Beruf',
+        cards: [
+          { id: 'p3-1', word: 'Beruf', article: 'der Beruf, -e', zh: '职业',
+            examples: ['Was sind Sie von Beruf?', 'Was machen Sie beruflich?'],
+            tip: '问职业最地道：Was sind Sie von Beruf? 或 Was machen Sie beruflich?。' },
+          { id: 'p3-2', word: 'Eltern', article: 'die Eltern (Pl.)', zh: '父母',
+            examples: ['Wo leben Ihre Eltern?', 'Besuchen Sie Ihre Eltern oft?'],
+            tip: 'die Eltern 只有复数形式，动词须用复数变位。' },
+          { id: 'p3-3', word: 'Kinder', article: 'die Kinder (Pl.)', zh: '孩子们',
+            examples: ['Haben Sie Kinder?', 'Wie alt sind Ihre Kinder?'],
+            tip: '复数直接用 Haben Sie Kinder?，不要加不定冠词。' },
+          { id: 'p3-4', word: 'Kollegen', article: 'die Kollegen (Pl.)', zh: '同事们',
+            examples: ['Wie verstehen Sie sich mit Ihren Kollegen?', 'Sind Ihre Kollegen nett?'],
+            tip: '固定搭配：sich gut mit jm. verstehen（mit + 复数第三格词尾加 -n）。' },
+          { id: 'p3-5', word: 'Teilzeit', article: 'die Teilzeit, o. Pl.', zh: '兼职；非全日制',
+            examples: ['Arbeiten Sie in Teilzeit oder Vollzeit?', 'Finden Sie Arbeit in Teilzeit gut?'],
+            tip: '固定搭配：in Teilzeit arbeiten（做兼职）。' },
+          { id: 'p3-6', word: 'studieren', article: 'studieren (studiert, studierte, hat studiert)', zh: '读大学；攻读',
+            examples: ['Was studieren Sie?', 'Wo möchten Sie in Deutschland studieren?'],
+            tip: 'studieren 指在高校就读；中小学上学用 zur Schule gehen。' }
+        ]
+      },
+      {
+        id: 'pred-post', group: 'predicted', tag: '预测 · L6', name: 'Thema: Post & Kommunikation',
+        cards: [
+          { id: 'p4-1', word: 'Brief', article: 'der Brief, -e', zh: '信',
+            examples: ['Wohin soll ich den Brief legen?', 'Haben Sie den Brief schon abgeschickt?'],
+            tip: '平放信件用 legen（动四：auf den Tisch）；寄信用 abschicken / schicken。' },
+          { id: 'p4-2', word: 'Paket', article: 'das Paket, -e', zh: '包裹',
+            examples: ['Wann kommt das Paket an?', 'Wo kann ich ein Paket aufgeben?'],
+            tip: '寄包裹：ein Paket aufgeben / abschicken；到达用 ankommen。' },
+          { id: 'p4-3', word: 'Adresse', article: 'die Adresse, -n', zh: '地址',
+            examples: ['Können Sie mir Ihre Adresse geben?', 'Wie ist Ihre Adresse?'],
+            tip: '问地址用 Wie ist Ihre Adresse?，不用 *Was ist ...?。' },
+          { id: 'p4-4', word: 'E-Mail', article: 'die E-Mail, -s', zh: '电子邮件',
+            examples: ['Schreiben Sie mir oft E-Mails?', 'Haben Sie meine E-Mail bekommen?'],
+            tip: 'schreiben + D. (mir) + A. (eine E-Mail)。' },
+          { id: 'p4-5', word: 'Telefonnummer', article: 'die Telefonnummer, -n', zh: '电话号码',
+            examples: ['Wie ist Ihre Telefonnummer?', 'Darf ich Ihre Telefonnummer haben?'],
+            tip: '询问电话号码或地址固定用 Wie ist ...?。' },
+          { id: 'p4-6', word: 'schicken', article: 'schicken (schickt, schickte, hat geschickt)', zh: '寄；发送',
+            examples: ['Wann schicken Sie mir das Paket?', 'Können Sie mir die Infos per E-Mail schicken?'],
+            tip: 'schicken 支配“人三物四”：jm. (D.) etwas (A.) schicken。' }
+        ]
+      },
+      {
+        id: 'pred-gesundheit', group: 'predicted', tag: '预测 · L4/L5', name: 'Thema: Gesundheit & Alltag',
+        cards: [
+          { id: 'p5-1', word: 'Arzt', article: 'der Arzt, -¨e', zh: '医生',
+            examples: ['Müssen Sie heute zum Arzt gehen?', 'Kennen Sie einen guten Arzt hier?'],
+            tip: '去看医生固定用 zum Arzt gehen；区分 kennen（认识）与 wissen（知道事实）。' },
+          { id: 'p5-2', word: 'Termin', article: 'der Termin, -e', zh: '预约；约会',
+            examples: ['Haben Sie schon einen Termin beim Arzt?', 'Wann ist Ihr nächster Termin?'],
+            tip: '在医生处有预约用 einen Termin beim Arzt haben（bei dem）。' },
+          { id: 'p5-3', word: 'Sport', article: 'der Sport, o. Pl.', zh: '体育运动',
+            examples: ['Machen Sie gern Sport?', 'Welchen Sport treiben Sie am liebsten?'],
+            tip: '固定搭配：Sport machen 或 Sport treiben（做运动）。' },
+          { id: 'p5-4', word: 'Schlaf', article: 'der Schlaf, o. Pl.', zh: '睡眠',
+            examples: ['Wie viele Stunden Schlaf brauchen Sie?', 'Ist guter Schlaf für Sie wichtig?'],
+            tip: '也可直接用动词 schlafen：Wie lange schlafen Sie pro Nacht?。' },
+          { id: 'p5-5', word: 'Pause', article: 'die Pause, -n', zh: '休息',
+            examples: ['Machen Sie oft eine Pause?', 'Wann haben Sie eine kurze Pause?'],
+            tip: '固定搭配：eine Pause machen（休息一下）。' },
+          { id: 'p5-6', word: 'krank', article: 'krank (Adj.)', zh: '生病的',
+            examples: ['Bleiben Sie zu Hause, wenn Sie krank sind?', 'Seit wann sind Sie krank?'],
+            tip: 'wenn 引导条件/时间从句，变位动词放句末（wenn Sie krank sind）。' }
+        ]
+      },
+      {
+        id: 'pred-arbeit', group: 'predicted', tag: '预测 · L2/L5/L16', name: 'Thema: Arbeit & Studium',
+        cards: [
+          { id: 'p6-1', word: 'Prüfung', article: 'die Prüfung, -en', zh: '考试',
+            examples: ['Wann haben Sie Ihre Deutschprüfung?', 'Wissen Sie, ob die Prüfung schwer ist?'],
+            tip: 'ob 引导“是否”宾语从句，动词放句末；准备考试：sich vorbereiten auf + A.。' },
+          { id: 'p6-2', word: 'Hausaufgaben', article: 'die Hausaufgaben (Pl.)', zh: '家庭作业',
+            examples: ['Wann machen Sie Ihre Hausaufgaben?', 'Haben Sie heute viele Hausaufgaben?'],
+            tip: '通常用复数形式；固定搭配：Hausaufgaben machen。' },
+          { id: 'p6-3', word: 'Büro', article: 'das Büro, -s', zh: '办公室',
+            examples: ['Arbeiten Sie gern im Büro oder zu Hause?', 'Um wie viel Uhr gehen Sie ins Büro?'],
+            tip: '在办公室用 im Büro（静三），去办公室用 ins Büro（动四），在家用 zu Hause。' },
+          { id: 'p6-4', word: 'Praktikum', article: 'das Praktikum, Praktika', zh: '实习',
+            examples: ['Haben Sie schon ein Praktikum gemacht?', 'Wo möchten Sie Ihr Praktikum machen?'],
+            tip: '固定搭配：ein Praktikum machen（做实习）。' },
+          { id: 'p6-5', word: 'Deutschkurs', article: 'der Deutschkurs, -e', zh: '德语课；德语班',
+            examples: ['Wie oft besuchen Sie den Deutschkurs?', 'Gefällt Ihnen der Deutschkurs?'],
+            tip: '上德语班用 einen Deutschkurs besuchen；gefallen 后接第三格 Ihnen。' },
+          { id: 'p6-6', word: 'wichtig', article: 'wichtig (Adj.)', zh: '重要的',
+            examples: ['Finden Sie, dass Grammatik wichtig ist?', 'Was ist für Sie im Beruf am wichtigsten?'],
+            tip: 'dass 引导宾语从句动词放句末；固定搭配：wichtig für + A.。' }
+        ]
+      },
+      {
+        id: 'pred-nachbarschaft', group: 'predicted', tag: '预测 · L12', name: 'Thema: Wohnen & Nachbarschaft',
+        cards: [
+          { id: 'p7-1', word: 'Miete', article: 'die Miete, -n', zh: '房租',
+            examples: ['Zahlen Sie eine hohe Miete?', 'Wie finden Sie die Miete in dieser Stadt?'],
+            tip: '房租高低用 hoch / niedrig，不用 groß / klein。' },
+          { id: 'p7-2', word: 'Balkon', article: 'der Balkon, -e / -s', zh: '阳台',
+            examples: ['Stellen Sie Blumen auf den Balkon?', 'Stehen bei Ihnen Stühle auf dem Balkon?'],
+            tip: '“静三动四”：放花到阳台上 auf den Balkon（A.），椅子在阳台上 auf dem Balkon（D.）。' },
+          { id: 'p7-3', word: 'Nachbarn', article: 'die Nachbarn (Pl.)', zh: '邻居们',
+            examples: ['Sind Ihre Nachbarn freundlich?', 'Helfen Sie Ihren Nachbarn manchmal?'],
+            tip: 'helfen 固定支配第三格（Dativ）：Ihren Nachbarn。' },
+          { id: 'p7-4', word: 'Möbel', article: 'die Möbel (Pl.)', zh: '家具（复数）',
+            examples: ['Wohin stellen Sie die neuen Möbel?', 'Haben Sie schon Möbel für Ihre Wohnung gekauft?'],
+            tip: 'die Möbel 通常用作复数；区分放置动词 stellen / legen / hängen。' },
+          { id: 'p7-5', word: 'U-Bahn', article: 'die U-Bahn, -en', zh: '地铁',
+            examples: ['Gibt es eine U-Bahn in der Nähe?', 'Wie weit ist es bis zur U-Bahn?'],
+            tip: 'in der Nähe（在附近）；到地铁站用 bis zur U-Bahn（zu der）。' },
+          { id: 'p7-6', word: 'ruhig', article: 'ruhig (Adj.)', zh: '安静的',
+            examples: ['Wohnen Sie in einer ruhigen Gegend?', 'Ist Ihr Zimmer nachts ruhig?'],
+            tip: '反义词是 laut（吵闹的）；in einer ruhigen Gegend（静三，阴性形容词词尾 -en）。' }
+        ]
+      },
+
+      // 分组三：教材深度挖掘新增主题（A1 L1–L14 + A2 L15–L16，10 个主题，60 张）
+      {
+        id: 'new-flughafen', group: 'new', tag: '新增 · L2', name: 'Thema: Auf dem Flughafen',
+        cards: [
+          { id: 'n1-1', word: 'Flughafen', article: 'der Flughafen, -¨', zh: '机场',
+            examples: ['Wie kommen Sie zum Flughafen?', 'Wissen Sie, wie weit der Flughafen ist?'],
+            tip: '去机场用 zum Flughafen（zu dem）；在机场上用 auf dem Flughafen。' },
+          { id: 'n1-2', word: 'Zoll', article: 'der Zoll, -¨e', zh: '海关；关税',
+            examples: ['Wo ist hier der Zoll?', 'Muss ich am Zoll meinen Koffer öffnen?'],
+            tip: '在海关固定用 am Zoll（an dem）。' },
+          { id: 'n1-3', word: 'Koffer', article: 'der Koffer, -', zh: '行李箱',
+            examples: ['Haben Sie einen großen Koffer dabei?', 'Was ist in Ihrem Koffer?'],
+            tip: '单复数同形（der Koffer / die Koffer）；“随身携带”用 dabei haben。' },
+          { id: 'n1-4', word: 'Flugzeug', article: 'das Flugzeug, -e', zh: '飞机',
+            examples: ['Um wie viel Uhr fliegt das Flugzeug ab?', 'Kommt Ihr Flugzeug pünktlich an?'],
+            tip: '起飞 abfliegen，降落/抵达 ankommen，均为可分动词。' },
+          { id: 'n1-5', word: 'Vorname', article: 'der Vorname, -n', zh: '名字（名）',
+            examples: ['Wie ist Ihr Vorname?', 'Können Sie Ihren Vornamen bitte buchstabieren?'],
+            tip: 'der Vorname 属于弱变化名词（n-Deklination），第四格为 Ihren Vornamen。' },
+          { id: 'n1-6', word: 'Heimatland', article: 'das Heimatland, -¨er', zh: '祖国；故乡国家',
+            examples: ['Welches Land ist Ihr Heimatland?', 'Fahren Sie oft in Ihr Heimatland zurück?'],
+            tip: '返回祖国用 in Ihr Heimatland zurückfahren（in + A.）。' }
+        ]
+      },
+      {
+        id: 'new-einladung', group: 'new', tag: '新增 · L7', name: 'Thema: Einladung & Geschenke',
+        cards: [
+          { id: 'n2-1', word: 'Geburtstag', article: 'der Geburtstag, -e', zh: '生日',
+            examples: ['Wann feiern Sie Ihren Geburtstag?', 'Darf ich Ihnen zum Geburtstag gratulieren?'],
+            tip: 'gratulieren + D.（Ihnen）+ zum Geburtstag（祝贺生日）。' },
+          { id: 'n2-2', word: 'Geschenk', article: 'das Geschenk, -e', zh: '礼物',
+            examples: ['Gefällt Ihnen das Geschenk?', 'Was schenken Sie Ihrem Freund zum Geburtstag?'],
+            tip: 'schenken 支配“人三物四”；gefallen 支配第三格（Ihnen）。' },
+          { id: 'n2-3', word: 'Blume', article: 'die Blume, -n', zh: '花',
+            examples: ['Mögen Sie Blumen?', 'Welche Blumen kaufen Sie für die Einladung?'],
+            tip: '泛指送花/喜欢花通常用复数 Blumen。' },
+          { id: 'n2-4', word: 'Torte', article: 'die Torte, -n', zh: '奶油蛋糕；大蛋糕',
+            examples: ['Haben Sie eine Torte für die Party bestellt?', 'Schmeckt Ihnen die Torte gut?'],
+            tip: 'schmecken 支配第三格（Dativ），询问味道：Wie schmeckt Ihnen ...?。' },
+          { id: 'n2-5', word: 'Eintrittskarte', article: 'die Eintrittskarte, -n', zh: '入场券；门票',
+            examples: ['Haben Sie schon eine Eintrittskarte für das Konzert?', 'Wie viel kostet eine Eintrittskarte?'],
+            tip: '可数名词单数需加冠词 eine / die；固定搭配：für das Konzert。' },
+          { id: 'n2-6', word: 'Einladung', article: 'die Einladung, -en', zh: '邀请；请帖',
+            examples: ['Haben Sie meine Einladung bekommen?', 'Können Sie mir sagen, ob Sie die Einladung annehmen?'],
+            tip: '接受邀请：die Einladung annehmen；拒绝邀请：absagen。' }
+        ]
+      },
+      {
+        id: 'new-restaurant', group: 'new', tag: '新增 · L8', name: 'Thema: Im Restaurant & Café',
+        cards: [
+          { id: 'n3-1', word: 'Speisekarte', article: 'die Speisekarte, -n', zh: '菜单',
+            examples: ['Kann ich bitte die Speisekarte haben?', 'Steht das Gericht auf der Speisekarte?'],
+            tip: '“在菜单上”固定用 auf der Speisekarte（静三）。' },
+          { id: 'n3-2', word: 'Vorspeise', article: 'die Vorspeise, -n', zh: '开胃菜；前菜',
+            examples: ['Nehmen Sie eine Suppe als Vorspeise?', 'Was möchten Sie als Vorspeise bestellen?'],
+            tip: '固定搭配：als Vorspeise（作为前菜，als 后常不加冠词）。' },
+          { id: 'n3-3', word: 'Kellner', article: 'der Kellner, -', zh: '男服务员',
+            examples: ['Haben Sie den Kellner schon gerufen?', 'Ist der Kellner hier freundlich?'],
+            tip: 'rufen 支配第四格（den Kellner）；女服务员为 die Kellnerin。' },
+          { id: 'n3-4', word: 'Trinkgeld', article: 'das Trinkgeld, -er', zh: '小费',
+            examples: ['Geben Sie im Restaurant immer Trinkgeld?', 'Wie viel Trinkgeld gibt man in Deutschland?'],
+            tip: '给小费固定用 Trinkgeld geben（通常不加冠词）。' },
+          { id: 'n3-5', word: 'Kaffee', article: 'der Kaffee, -s', zh: '咖啡',
+            examples: ['Trinken Sie Ihren Kaffee mit Milch und Zucker?', 'Möchten Sie noch eine Tasse Kaffee?'],
+            tip: '量词搭配：eine Tasse Kaffee（中间不用 of/von）。' },
+          { id: 'n3-6', word: 'bestellen', article: 'bestellen (bestellt, bestellte, hat bestellt)', zh: '点菜；预订',
+            examples: ['Haben Sie schon einen Tisch bestellt?', 'Möchten Sie jetzt bestellen?'],
+            tip: 'bestellen 为不可分动词，过去分词无 ge-（hat bestellt）。' }
+        ]
+      },
+      {
+        id: 'new-kleidung', group: 'new', tag: '新增 · L10', name: 'Thema: Kleidung & Farben',
+        cards: [
+          { id: 'n4-1', word: 'Kleid', article: 'das Kleid, -er', zh: '连衣裙；衣服',
+            examples: ['Wie gefällt Ihnen das Kleid?', 'Wo haben Sie dieses schöne Kleid gekauft?'],
+            tip: '复数 die Kleider 可泛指衣服；gefallen + Dativ（Ihnen）。' },
+          { id: 'n4-2', word: 'Mantel', article: 'der Mantel, -¨', zh: '大衣',
+            examples: ['Tragen Sie im Winter einen warmen Mantel?', 'Ist Ihnen der Mantel nicht zu lang?'],
+            tip: '穿衣服用 tragen（einen Mantel tragen，第四格）。' },
+          { id: 'n4-3', word: 'Farbe', article: 'die Farbe, -n', zh: '颜色',
+            examples: ['Welche Farbe mögen Sie am liebsten?', 'Gefällt Ihnen die Farbe?'],
+            tip: '询问颜色：Welche Farbe hat ...?（……是什么颜色？）。' },
+          { id: 'n4-4', word: 'Sportschuhe', article: 'die Sportschuhe (Pl.; Sg. der Sportschuh, -e)', zh: '运动鞋',
+            examples: ['Brauchen Sie neue Sportschuhe?', 'Wie viel haben Ihre Sportschuhe gekostet?'],
+            tip: '鞋子成双出现，日常多用复数 die Sportschuhe。' },
+          { id: 'n4-5', word: 'Größe', article: 'die Größe, -n', zh: '尺码；大小',
+            examples: ['Welche Größe tragen Sie?', 'Haben Sie den Pullover auch in Größe M?'],
+            tip: '询问尺码固定用 Welche Größe haben / tragen Sie?；in Größe M。' },
+          { id: 'n4-6', word: 'passen', article: 'passen (passt, passte, hat gepasst + D.)', zh: '合身；合适；相配',
+            examples: ['Passt Ihnen die Jacke?', 'Passt die Farbe zu Ihrem Mantel?'],
+            tip: '“对某人合身”用 passen + D.（Ihnen）；“与……相配”用 passen zu + D.。' }
+        ]
+      },
+      {
+        id: 'new-sport', group: 'new', tag: '新增 · L16', name: 'Thema: Sportarten & Bewegung',
+        cards: [
+          { id: 'n5-1', word: 'Fußball', article: 'der Fußball, -¨e', zh: '足球',
+            examples: ['Spielen Sie gern Fußball?', 'Wissen Sie, wann das Fußballspiel anfängt?'],
+            tip: 'wann 引导间接疑问句，变位动词 anfängt 放句末。' },
+          { id: 'n5-2', word: 'Tennis', article: 'das Tennis, o. Pl.', zh: '网球',
+            examples: ['Spielen Sie manchmal Tennis?', 'Können Sie mir sagen, was man zum Tennisspiel braucht?'],
+            tip: 'was 引导间接疑问句，动词 braucht 放句末；运动名称前通常不加冠词。' },
+          { id: 'n5-3', word: 'schwimmen', article: 'schwimmen (schwimmt, schwamm, ist geschwommen)', zh: '游泳',
+            examples: ['Gehen Sie im Sommer oft schwimmen?', 'Können Sie gut schwimmen?'],
+            tip: '注意完成时用 sein 作助动词：ist geschwommen。' },
+          { id: 'n5-4', word: 'Training', article: 'das Training, -s', zh: '训练',
+            examples: ['Wann haben Sie Training?', 'Wie lange dauert Ihr Training normalerweise?'],
+            tip: '询问持续时长用 Wie lange dauert ...?。' },
+          { id: 'n5-5', word: 'Spaziergang', article: 'der Spaziergang, -¨e', zh: '散步',
+            examples: ['Machen Sie abends gern einen Spaziergang?', 'Wollen wir einen Spaziergang im Park machen?'],
+            tip: '固定搭配：einen Spaziergang machen（也可以用动词 spazieren gehen）。' },
+          { id: 'n5-6', word: 'Sporthalle', article: 'die Sporthalle, -n', zh: '体育馆',
+            examples: ['Wissen Sie, ob es hier eine Sporthalle gibt?', 'Wo ist die Sporthalle?'],
+            tip: 'ob 引导“是否”从句，gibt 放句末；“有……”用 es gibt + A.。' }
+        ]
+      },
+      {
+        id: 'new-liebling', group: 'new', tag: '新增 · L8/L11', name: 'Thema: Lieblingssachen & Vergleich',
+        cards: [
+          { id: 'n6-1', word: 'Lieblingshobby', article: 'das Lieblingshobby, -s', zh: '最喜欢的爱好',
+            examples: ['Was ist Ihr Lieblingshobby?', 'Haben Sie viel Zeit für Ihr Lieblingshobby?'],
+            tip: '复合词词性由最后一个词（das Hobby）决定；für + 第四格。' },
+          { id: 'n6-2', word: 'Lieblingsspeise', article: 'die Lieblingsspeise, -n', zh: '最喜欢的菜肴',
+            examples: ['Was ist Ihre Lieblingsspeise?', 'Können Sie Ihre Lieblingsspeise selbst kochen?'],
+            tip: '复合词词性随 die Speise（阴性）；注意 selbst 放宾语后强调“亲自”。' },
+          { id: 'n6-3', word: 'Lieblingsstadt', article: 'die Lieblingsstadt, -¨e', zh: '最喜欢的城市',
+            examples: ['Welche Stadt ist Ihre Lieblingsstadt?', 'Warum gefällt Ihnen Ihre Lieblingsstadt so gut?'],
+            tip: 'gefallen + Dativ（Ihnen）；用 welche 询问“哪一个”。' },
+          { id: 'n6-4', word: 'Lieblingslied', article: 'das Lieblingslied, -er', zh: '最喜欢的歌',
+            examples: ['Wie heißt Ihr Lieblingslied?', 'Hören Sie Ihr Lieblingslied oft?'],
+            tip: '询问歌名、书名、人名用 Wie heißt ...?。' },
+          { id: 'n6-5', word: 'Lieblingszeitung', article: 'die Lieblingszeitung, -en', zh: '最喜欢的报纸',
+            examples: ['Lesen Sie Ihre Lieblingszeitung täglich?', 'Wie heißt Ihre Lieblingszeitung?'],
+            tip: 'lesen 第二、三人称单数换音（liest）；敬语 Sie 用 lesen。' },
+          { id: 'n6-6', word: 'Lieblingssportler', article: 'der Lieblingssportler, -', zh: '最喜欢的男运动员',
+            examples: ['Wer ist Ihr Lieblingssportler?', 'Kennen Sie meinen Lieblingssportler?'],
+            tip: '问人用 Wer ist ...?；认识某人用 kennen + 第四格。' }
+        ]
+      },
+      {
+        id: 'new-auskunft', group: 'new', tag: '新增 · L8/L15', name: 'Thema: Auskunft & Öffnungszeiten',
+        cards: [
+          { id: 'n7-1', word: 'Bank', article: 'die Bank, -en', zh: '银行',
+            examples: ['Wissen Sie, wann die Bank öffnet?', 'Gehen Sie heute auf die Bank?'],
+            tip: '去银行常用 auf die Bank gehen（动四），在银行用 in / auf der Bank。' },
+          { id: 'n7-2', word: 'Bibliothek', article: 'die Bibliothek, -en', zh: '图书馆',
+            examples: ['Können Sie mir sagen, wie lange die Bibliothek geöffnet ist?', 'Lernen Sie oft in der Bibliothek?'],
+            tip: 'wie lange 引导间接疑问句，ist 放句末；在图书馆用 in der Bibliothek。' },
+          { id: 'n7-3', word: 'Friseur', article: 'der Friseur, -e', zh: '理发店；理发师',
+            examples: ['Haben Sie einen Termin beim Friseur?', 'Wann gehen Sie zum Friseur?'],
+            tip: '表示“去某职业者处”用 zu（zum Friseur），“在……处”用 bei（beim Friseur）。' },
+          { id: 'n7-4', word: 'Zoo', article: 'der Zoo, -s', zh: '动物园',
+            examples: ['Gehen Sie am Wochenende gern in den Zoo?', 'Wissen Sie, ob der Zoo am Montag geöffnet ist?'],
+            tip: '去动物园用 in den Zoo（阳性动四）；在动物园里用 im Zoo（静三）。' },
+          { id: 'n7-5', word: 'Ausstellung', article: 'die Ausstellung, -en', zh: '展览',
+            examples: ['Interessieren Sie sich für die Ausstellung?', 'Wann beginnt die Ausstellung?'],
+            tip: '固定反身动词搭配：sich interessieren für + A.（对……感兴趣）。' },
+          { id: 'n7-6', word: 'Eintritt', article: 'der Eintritt, -e', zh: '入场；门票费',
+            examples: ['Wie viel kostet der Eintritt?', 'Können Sie mir sagen, ob der Eintritt frei ist?'],
+            tip: '询问门票免费与否：Ist der Eintritt frei?。' }
+        ]
+      },
+      {
+        id: 'new-deutsch', group: 'new', tag: '新增 · L5/L8', name: 'Thema: Deutsch lernen & Unterricht',
+        cards: [
+          { id: 'n8-1', word: 'Wörterbuch', article: 'das Wörterbuch, -¨er', zh: '词典',
+            examples: ['Haben Sie ein gutes Wörterbuch?', 'Benutzen Sie im Unterricht ein Wörterbuch?'],
+            tip: '复合词词性由 das Buch 决定；benutzen 支配第四格（A.）。' },
+          { id: 'n8-2', word: 'Unterricht', article: 'der Unterricht, o. Pl.', zh: '上课；课程',
+            examples: ['Wann beginnt Ihr Unterricht?', 'Wie gefällt Ihnen der Unterricht?'],
+            tip: '“在课堂上”固定用 im Unterricht（in dem）。' },
+          { id: 'n8-3', word: 'Test', article: 'der Test, -s', zh: '测验；考试',
+            examples: ['Haben wir morgen einen Test?', 'Haben Sie sich auf den Test vorbereitet?'],
+            tip: '固定搭配：sich auf einen Test vorbereiten（为测验做准备，A.）。' },
+          { id: 'n8-4', word: 'Pause', article: 'die Pause, -n', zh: '课间；休息',
+            examples: ['Wie lange dauert die Pause?', 'Was machen Sie normalerweise in der Pause?'],
+            tip: '“在课间/休息期间”用 in der Pause（静三）。' },
+          { id: 'n8-5', word: 'Notiz', article: 'die Notiz, -en', zh: '笔记；便条',
+            examples: ['Machen Sie im Unterricht Notizen?', 'Darf ich mir Ihre Notizen ansehen?'],
+            tip: '固定搭配：sich Notizen machen（记笔记）。' },
+          { id: 'n8-6', word: 'wiederholen', article: 'wiederholen (wiederholt, wiederholte, hat wiederholt)', zh: '复习；重复',
+            examples: ['Können Sie den Satz bitte wiederholen?', 'Wiederholen Sie die Grammatik jeden Tag?'],
+            tip: '表达“复习/重复”时 wiederholen 为不可分动词，过去分词 hat wiederholt。' }
+        ]
+      },
+      {
+        id: 'new-kochen', group: 'new', tag: '新增 · L8/L14', name: 'Thema: Kochen & Eintopf',
+        cards: [
+          { id: 'n9-1', word: 'Eintopf', article: 'der Eintopf, -¨e', zh: '炖菜；大杂烩',
+            examples: ['Essen Sie gern Eintopf?', 'Wissen Sie, wie man Eintopf kocht?'],
+            tip: 'wie 引导间接疑问句，动词 kocht 放句末。' },
+          { id: 'n9-2', word: 'Reis', article: 'der Reis, o. Pl.', zh: '米饭；大米',
+            examples: ['Essen Sie lieber Reis oder Kartoffeln?', 'Kochen Sie heute Abend Reis?'],
+            tip: 'der Reis 为不可数名词，通常不加不定冠词。' },
+          { id: 'n9-3', word: 'Suppe', article: 'die Suppe, -n', zh: '汤',
+            examples: ['Möchten Sie eine Suppe bestellen?', 'Schmeckt Ihnen die Suppe?'],
+            tip: '喝汤在德语里用 essen（eine Suppe essen），不用 trinken。' },
+          { id: 'n9-4', word: 'Butter', article: 'die Butter, o. Pl.', zh: '黄油',
+            examples: ['Essen Sie Brot mit Butter?', 'Brauchen Sie noch ein Stück Butter?'],
+            tip: '不可数名词，数量表达用 ein Stück Butter（一块黄油）。' },
+          { id: 'n9-5', word: 'Mineralwasser', article: 'das Mineralwasser, -', zh: '矿泉水',
+            examples: ['Trinken Sie gern Mineralwasser?', 'Möchten Sie eine Flasche Mineralwasser?'],
+            tip: '餐厅点单常用 ein Glas / eine Flasche Mineralwasser。' },
+          { id: 'n9-6', word: 'kochen', article: 'kochen (kocht, kochte, hat gekocht)', zh: '做饭；烹饪',
+            examples: ['Können Sie chinesisch kochen?', 'Wie oft kochen Sie selbst zu Hause?'],
+            tip: '表示做哪国菜用副词（chinesisch / deutsch kochen），首字母小写。' }
+        ]
+      },
+      {
+        id: 'new-lebenslauf', group: 'new', tag: '新增 · L2/L9', name: 'Thema: Lebenslauf & Herkunft',
+        cards: [
+          { id: 'n10-1', word: 'Lebenslauf', article: 'der Lebenslauf, -¨e', zh: '简历；履历',
+            examples: ['Haben Sie Ihren Lebenslauf schon geschrieben?', 'Steht Ihr Praktikum im Lebenslauf?'],
+            tip: '“在简历里”固定用 im Lebenslauf（in dem）。' },
+          { id: 'n10-2', word: 'Geburtsort', article: 'der Geburtsort, -e', zh: '出生地',
+            examples: ['Wie heißt Ihr Geburtsort?', 'Wohnen Sie noch in Ihrem Geburtsort?'],
+            tip: '询问出生地也可以直接用 Wo sind Sie geboren?。' },
+          { id: 'n10-3', word: 'Wohnort', article: 'der Wohnort, -e', zh: '居住地',
+            examples: ['Was ist Ihr aktueller Wohnort?', 'Wie gefällt Ihnen Ihr Wohnort?'],
+            tip: '表达“住在某城市”用介词 in：Ich wohne in Shanghai。' },
+          { id: 'n10-4', word: 'Schule', article: 'die Schule, -n', zh: '学校（中小学）',
+            examples: ['In welcher Stadt haben Sie die Schule besucht?', 'Gehen Ihre Kinder schon zur Schule?'],
+            tip: '上中小学固定用 zur Schule gehen 或 die Schule besuchen。' },
+          { id: 'n10-5', word: 'Universität', article: 'die Universität, -en', zh: '大学',
+            examples: ['An welcher Universität studieren Sie?', 'Wann haben Sie an der Universität begonnen?'],
+            tip: '“在某大学学习”固定用介词 an：an der Universität studieren。' },
+          { id: 'n10-6', word: 'Fremdsprache', article: 'die Fremdsprache, -n', zh: '外语',
+            examples: ['Welche Fremdsprachen sprechen Sie?', 'Finden Sie Deutsch als Fremdsprache schwer?'],
+            tip: '询问会说哪些外语：Welche Fremdsprachen sprechen Sie?。' }
+        ]
+      }
+    ];
+
+    // Flatten map for quick lookup
+    const ALL_CARDS_MAP = new Map();
+    const ALL_THEMES_MAP = new Map();
+    THEME_DATA.forEach(t => {
+      ALL_THEMES_MAP.set(t.id, t);
+      t.cards.forEach(c => ALL_CARDS_MAP.set(c.id, { ...c, themeId: t.id, themeName: t.name, themeTag: t.tag, themeGroup: t.group }));
+    });
+
+    const STORAGE_KEY = 'de_sprechen2_v2_state';
+
+    let state = {
+      mode: 'random',          // 'random' | 'manual' | 'list'
+      completedThemes: [],     // array of theme ids
+      masteredCards: [],       // array of card ids
+      drafts: {},              // { [cardId]: string }
+      session: null            // { themeId, cardIds: [6], completedIndices: [], currentIndex, showSummary, isManual }
+    };
+
+    let isFlipped = false;
+    let listFilterCat = 'all';
+    let modalCallback = null;
+    const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
+
+    // --- Persistence ---
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') {
+          state.mode = ['random', 'manual', 'list'].includes(parsed.mode) ? parsed.mode : 'random';
+          state.completedThemes = Array.isArray(parsed.completedThemes) ? parsed.completedThemes : [];
+          state.masteredCards = Array.isArray(parsed.masteredCards) ? parsed.masteredCards : [];
+          state.drafts = parsed.drafts && typeof parsed.drafts === 'object' ? parsed.drafts : {};
+          state.session = parsed.session && ALL_THEMES_MAP.has(parsed.session.themeId) ? parsed.session : null;
+        }
+      } catch (e) {
+        console.warn('localStorage load failed:', e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        console.warn('localStorage save failed:', e);
+      }
+    }
+
+    // --- Helpers ---
+    function shuffle(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function getGroupBadgeClass(group) {
+      if (group === 'original') return 'badge-orig';
+      if (group === 'predicted') return 'badge-pred';
+      return 'badge-new';
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => el.classList.remove('show'), 1900);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // --- Speech Synthesis ---
+    function speakText(text) {
+      if (!canSpeak) return;
+      try {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'de-DE';
+        utter.rate = 0.94;
+        window.speechSynthesis.speak(utter);
+      } catch (e) {
+        console.warn('Speech failed:', e);
+      }
+    }
+
+    function speakCurrentWord() {
+      if (!state.session) return;
+      const cardId = state.session.cardIds[state.session.currentIndex];
+      const card = ALL_CARDS_MAP.get(cardId);
+      if (card) speakText(card.word);
+    }
+
+    // --- Global Progress UI ---
+    function updateGlobalBadges() {
+      const totalThemes = THEME_DATA.length;
+      const totalCards = ALL_CARDS_MAP.size;
+      const doneThemes = state.completedThemes.filter(id => ALL_THEMES_MAP.has(id)).length;
+      const masteredCount = state.masteredCards.filter(id => ALL_CARDS_MAP.has(id)).length;
+
+      document.getElementById('badge-themes-done').textContent = `已完成 ${doneThemes} / ${totalThemes} 个主题`;
+      document.getElementById('badge-cards-mastered').textContent = `已掌握 ${masteredCount} / ${totalCards} 张词卡`;
+    }
+
+    // --- Mode Switching ---
+    function switchMode(mode) {
+      state.mode = mode;
+      saveState();
+
+      document.querySelectorAll('.mode-tab').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.mode === mode);
+      });
+
+      const workspace = document.getElementById('workspace-section');
+      const listSection = document.getElementById('list-section');
+      const manualBar = document.getElementById('manual-selector-bar');
+
+      if (mode === 'list') {
+        workspace.classList.add('hidden');
+        listSection.classList.remove('hidden');
+        renderListView();
+      } else {
+        listSection.classList.add('hidden');
+        workspace.classList.remove('hidden');
+        manualBar.classList.toggle('hidden', mode !== 'manual');
+
+        if (mode === 'manual') {
+          populateManualSelect();
+          if (!state.session) {
+            startThemeSession(THEME_DATA[0].id, true);
+          } else {
+            document.getElementById('manual-theme-select').value = state.session.themeId;
+            renderPracticeView();
+          }
+        } else {
+          renderPracticeView();
+        }
+      }
+    }
+
+    function populateManualSelect() {
+      const sel = document.getElementById('manual-theme-select');
+      const groups = [
+        { key: 'original', label: '原题练习 a–f（6组）' },
+        { key: 'predicted', label: '原有预测主题（7组）' },
+        { key: 'new', label: '教材新增预测主题（10组）' }
+      ];
+
+      sel.innerHTML = groups.map(g => {
+        const themes = THEME_DATA.filter(t => t.group === g.key);
+        const opts = themes.map(t => {
+          const done = state.completedThemes.includes(t.id) ? ' ✓' : '';
+          return `<option value="${t.id}">${escapeHtml(t.name)} [${escapeHtml(t.tag)}]${done}</option>`;
+        }).join('');
+        return `<optgroup label="${g.label}">${opts}</optgroup>`;
+      }).join('');
+
+      if (state.session) {
+        sel.value = state.session.themeId;
+      }
+    }
+
+    function handleManualThemeChange(themeId) {
+      if (!themeId || !ALL_THEMES_MAP.has(themeId)) return;
+      startThemeSession(themeId, true);
+      showToast(`已切换至：${ALL_THEMES_MAP.get(themeId).name}`);
+    }
+
+    // --- Session Management ---
+    function startThemeSession(themeId, isManual = false) {
+      const theme = ALL_THEMES_MAP.get(themeId);
+      if (!theme) return;
+      state.session = {
+        themeId: theme.id,
+        cardIds: shuffle(theme.cards.map(c => c.id)),
+        completedIndices: [],
+        currentIndex: 0,
+        showSummary: false,
+        isManual
+      };
+      isFlipped = false;
+      saveState();
+      renderPracticeView();
+      if (state.mode === 'manual') {
+        const sel = document.getElementById('manual-theme-select');
+        if (sel) sel.value = theme.id;
+      }
+    }
+
+    function startRandomTheme() {
+      const remaining = THEME_DATA.filter(t => !state.completedThemes.includes(t.id));
+      if (remaining.length === 0) {
+        openNewRoundModal();
+        return;
+      }
+      const picked = remaining[Math.floor(Math.random() * remaining.length)];
+      startThemeSession(picked.id, false);
+      showToast(`抽取新主题：${picked.name}`);
+    }
+
+    function replayCurrentTheme() {
+      if (!state.session) return;
+      startThemeSession(state.session.themeId, state.session.isManual);
+      showToast('已重新开始本主题 6 题');
+    }
+
+    function handleNextAfterSummary() {
+      if (state.mode === 'manual') {
+        switchMode('random');
+      }
+      startRandomTheme();
+    }
+
+    // --- Rendering Practice View ---
+    function renderPracticeView() {
+      const startHero = document.getElementById('start-hero');
+      const sessionContainer = document.getElementById('session-container');
+      const summaryContainer = document.getElementById('summary-container');
+
+      if (!state.session) {
+        startHero.classList.remove('hidden');
+        sessionContainer.classList.add('hidden');
+        summaryContainer.classList.add('hidden');
+
+        const remaining = THEME_DATA.length - state.completedThemes.filter(id => ALL_THEMES_MAP.has(id)).length;
+        const heroTitle = document.getElementById('hero-title');
+        const heroDesc = document.getElementById('hero-desc');
+        const heroBtn = document.getElementById('hero-start-btn');
+
+        if (remaining === 0) {
+          heroTitle.textContent = '🎉 恭喜！全部主题已完成';
+          heroDesc.textContent = `你已经完成了全部 ${THEME_DATA.length} 个主题（${ALL_CARDS_MAP.size} 张词卡）的练习！可以开启新一轮随机轮次，保留历史掌握记录继续巩固。`;
+          heroBtn.textContent = '开启新一轮随机练习';
+        } else {
+          heroTitle.textContent = '准备好开始随机抽题了吗？';
+          heroDesc.textContent = `当前还有 ${remaining} 个未完成主题。点击开始后随机抽取 1 个主题，完成全部 6 题后解锁下一主题。`;
+          heroBtn.textContent = '开始随机抽题';
+        }
+        return;
+      }
+
+      startHero.classList.add('hidden');
+
+      if (state.session.showSummary) {
+        sessionContainer.classList.add('hidden');
+        summaryContainer.classList.remove('hidden');
+        renderSummaryView();
+        return;
+      }
+
+      summaryContainer.classList.add('hidden');
+      sessionContainer.classList.remove('hidden');
+      renderActiveCard();
+    }
+
+    function renderActiveCard(animate = true) {
+      const s = state.session;
+      const theme = ALL_THEMES_MAP.get(s.themeId);
+      const cardId = s.cardIds[s.currentIndex];
+      const card = ALL_CARDS_MAP.get(cardId);
+      if (!theme || !card) return;
+
+      // Header & 6 slots
+      const tagEl = document.getElementById('session-tag');
+      tagEl.textContent = theme.tag;
+      tagEl.className = `badge ${getGroupBadgeClass(theme.group)}`;
+      document.getElementById('session-theme-name').textContent = theme.name;
+      document.getElementById('session-step-counter').textContent = `第 ${s.currentIndex + 1} / ${s.cardIds.length} 题`;
+
+      const bar = document.getElementById('six-slot-bar');
+      bar.innerHTML = s.cardIds.map((cid, idx) => {
+        const isDone = s.completedIndices.includes(idx);
+        const isMastered = state.masteredCards.includes(cid);
+        const isCur = idx === s.currentIndex;
+        const cls = ['slot-btn'];
+        if (isDone && isMastered) cls.push('mastered');
+        else if (isDone) cls.push('done');
+        if (isCur) cls.push('current');
+        return `<button type="button" class="${cls.join(' ')}" title="第 ${idx + 1} 题" onclick="goToCardIndex(${idx})"></button>`;
+      }).join('');
+
+      // Front
+      document.getElementById('front-theme-badge').textContent = `${theme.name} · ${theme.tag}`;
+      document.getElementById('front-word').textContent = card.word;
+      document.getElementById('front-master-badge').classList.toggle('hidden', !state.masteredCards.includes(card.id));
+      document.getElementById('front-speak-btn').classList.toggle('hidden', !canSpeak);
+
+      // Back
+      document.getElementById('back-theme-badge').textContent = `${theme.name} · ${theme.tag}`;
+      document.getElementById('back-article').textContent = card.article;
+      document.getElementById('back-zh').textContent = card.zh;
+      document.getElementById('back-tip').textContent = card.tip;
+
+      const exList = document.getElementById('back-examples');
+      exList.innerHTML = card.examples.map(ex => `
+        <li class="example-item">
+          <span>${escapeHtml(ex)}</span>
+          ${canSpeak ? `
+            <button type="button" class="speak-btn sm" title="朗读例句" onclick="event.stopPropagation(); speakText(${JSON.stringify(ex).replace(/"/g, '&quot;')})">
+              <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11 5L6 9H2v6h4l5 4V5z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.54 8.46a5 5 0 010 7.07" />
+              </svg>
+            </button>
+          ` : ''}
+        </li>
+      `).join('');
+
+      // Draft restore
+      const draft = state.drafts[card.id] || '';
+      document.getElementById('draft-textarea').value = draft;
+      updateBackDraftBox(draft);
+
+      // Flip reset
+      isFlipped = false;
+      document.getElementById('card-inner').classList.remove('is-flipped');
+
+      // Animation
+      if (animate) {
+        const wrapper = document.getElementById('card-wrapper');
+        wrapper.classList.remove('animate-draw');
+        void wrapper.offsetWidth;
+        wrapper.classList.add('animate-draw');
+      }
+
+      // Lock panel
+      const leftCount = s.cardIds.length - s.completedIndices.length;
+      const lockStatus = document.getElementById('lock-status-text');
+      const nextBtn = document.getElementById('btn-next-theme-locked');
+      if (leftCount > 0) {
+        lockStatus.textContent = '完成全部 6 题后可继续抽取';
+        nextBtn.disabled = true;
+        nextBtn.textContent = `还差 ${leftCount} 题解锁下一主题`;
+      } else {
+        lockStatus.textContent = '🎉 本主题 6 题已完成，已解锁下一主题';
+        nextBtn.disabled = false;
+        nextBtn.textContent = '🎲 抽取下一个随机主题';
+      }
+
+      document.getElementById('btn-reroll-link').classList.toggle('hidden', state.mode === 'manual');
+    }
+
+    function updateBackDraftBox(text) {
+      const trimmed = (text || '').trim();
+      const sec = document.getElementById('back-draft-section');
+      const box = document.getElementById('back-draft-text');
+      if (trimmed) {
+        box.textContent = trimmed;
+        sec.classList.remove('hidden');
+      } else {
+        sec.classList.add('hidden');
+      }
+    }
+
+    function handleDraftInput(val) {
+      if (!state.session) return;
+      const cardId = state.session.cardIds[state.session.currentIndex];
+      state.drafts[cardId] = val;
+      updateBackDraftBox(val);
+      saveState();
+    }
+
+    function clearCurrentDraft() {
+      if (!state.session) return;
+      const cardId = state.session.cardIds[state.session.currentIndex];
+      delete state.drafts[cardId];
+      document.getElementById('draft-textarea').value = '';
+      updateBackDraftBox('');
+      saveState();
+    }
+
+    function flipCard() {
+      isFlipped = !isFlipped;
+      document.getElementById('card-inner').classList.toggle('is-flipped', isFlipped);
+    }
+
+    function goToCardIndex(idx) {
+      if (!state.session) return;
+      if (idx < 0 || idx >= state.session.cardIds.length) return;
+      state.session.currentIndex = idx;
+      saveState();
+      renderActiveCard(true);
+    }
+
+    function completeCurrentCard(markMastered) {
+      const s = state.session;
+      if (!s) return;
+      const cardId = s.cardIds[s.currentIndex];
+
+      if (markMastered) {
+        if (!state.masteredCards.includes(cardId)) {
+          state.masteredCards.push(cardId);
+        }
+      }
+
+      if (!s.completedIndices.includes(s.currentIndex)) {
+        s.completedIndices.push(s.currentIndex);
+      }
+
+      updateGlobalBadges();
+
+      // Check if all 6 done
+      if (s.completedIndices.length >= s.cardIds.length) {
+        if (!state.completedThemes.includes(s.themeId)) {
+          state.completedThemes.push(s.themeId);
+        }
+        s.showSummary = true;
+        saveState();
+        updateGlobalBadges();
+        renderPracticeView();
+        showToast('太棒了！已完成本主题全部 6 题');
+        return;
+      }
+
+      // Move to next uncompleted card
+      let nextIdx = -1;
+      for (let step = 1; step <= s.cardIds.length; step++) {
+        const candidate = (s.currentIndex + step) % s.cardIds.length;
+        if (!s.completedIndices.includes(candidate)) {
+          nextIdx = candidate;
+          break;
+        }
+      }
+      if (nextIdx !== -1) s.currentIndex = nextIdx;
+
+      saveState();
+      renderActiveCard(true);
+    }
+
+    // --- Summary View ---
+    function renderSummaryView() {
+      const s = state.session;
+      const theme = ALL_THEMES_MAP.get(s.themeId);
+      if (!theme) return;
+
+      document.getElementById('summary-theme-title').textContent = `${theme.name} — 完成回顾`;
+      const masteredInTheme = s.cardIds.filter(id => state.masteredCards.includes(id)).length;
+      document.getElementById('summary-subtitle').textContent = `本主题已掌握 ${masteredInTheme} / ${s.cardIds.length} 张词卡`;
+
+      const listEl = document.getElementById('summary-list');
+      listEl.innerHTML = s.cardIds.map((cid, idx) => {
+        const card = ALL_CARDS_MAP.get(cid);
+        const isMastered = state.masteredCards.includes(cid);
+        const draft = (state.drafts[cid] || '').trim();
+        return `
+          <div class="summary-item ${isMastered ? 'is-mastered' : ''}">
+            <div class="summary-item-top">
+              <div>
+                <span class="summary-word">${idx + 1}. ${escapeHtml(card.article)}</span>
+                <span class="summary-zh">${escapeHtml(card.zh)}</span>
+              </div>
+              <button
+                type="button"
+                class="btn btn-sm ${isMastered ? 'btn-emerald' : 'btn-outline'}"
+                onclick="toggleMasterInSummary('${cid}')"
+              >
+                ${isMastered ? '已掌握 ✓' : '标为已掌握'}
+              </button>
+            </div>
+            ${draft ? `<div class="summary-draft"><strong>你的草稿：</strong>${escapeHtml(draft)}</div>` : ''}
+            <ul class="summary-examples">
+              ${card.examples.map(ex => `<li>${escapeHtml(ex)}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }).join('');
+
+      const remaining = THEME_DATA.filter(t => !state.completedThemes.includes(t.id)).length;
+      const nextBtn = document.getElementById('summary-next-btn');
+      if (remaining === 0) {
+        nextBtn.textContent = '🎉 全部完成！开启新一轮随机轮次';
+      } else {
+        nextBtn.textContent = '🎲 抽取下一个随机主题';
+      }
+    }
+
+    function toggleMasterInSummary(cardId) {
+      const idx = state.masteredCards.indexOf(cardId);
+      if (idx === -1) state.masteredCards.push(cardId);
+      else state.masteredCards.splice(idx, 1);
+      saveState();
+      updateGlobalBadges();
+      renderSummaryView();
+    }
+
+    // --- All Cards List View ---
+    function setListFilter(cat) {
+      listFilterCat = cat;
+      document.querySelectorAll('#list-filter-pills .filter-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.cat === cat);
+      });
+      renderListView();
+    }
+
+    function renderListView() {
+      const q = (document.getElementById('list-search').value || '').trim().toLowerCase();
+      const container = document.getElementById('list-container');
+
+      const filteredThemes = THEME_DATA.filter(t => {
+        if (listFilterCat !== 'all' && t.group !== listFilterCat) return false;
+        if (!q) return true;
+        if (t.name.toLowerCase().includes(q) || t.tag.toLowerCase().includes(q)) return true;
+        return t.cards.some(c =>
+          c.word.toLowerCase().includes(q) ||
+          c.article.toLowerCase().includes(q) ||
+          c.zh.toLowerCase().includes(q) ||
+          c.tip.toLowerCase().includes(q)
+        );
+      });
+
+      if (filteredThemes.length === 0) {
+        container.innerHTML = `<div class="panel" style="text-align:center;color:var(--ink-muted);">未找到匹配的词卡或主题</div>`;
+        return;
+      }
+
+      container.innerHTML = filteredThemes.map((t, idx) => {
+        const doneTheme = state.completedThemes.includes(t.id);
+        const masteredCount = t.cards.filter(c => state.masteredCards.includes(c.id)).length;
+        const cardsToRender = q
+          ? t.cards.filter(c =>
+              t.name.toLowerCase().includes(q) ||
+              c.word.toLowerCase().includes(q) ||
+              c.article.toLowerCase().includes(q) ||
+              c.zh.toLowerCase().includes(q) ||
+              c.tip.toLowerCase().includes(q)
+            )
+          : t.cards;
+
+        const isOpen = q.length > 0 || idx < 2;
+        return `
+          <div class="theme-accordion">
+            <button type="button" class="accordion-header" onclick="toggleAccordion(this)">
+              <div class="accordion-title-group">
+                <span class="badge ${getGroupBadgeClass(t.group)}">${escapeHtml(t.tag)}</span>
+                <span class="accordion-title">${escapeHtml(t.name)}</span>
+                ${doneTheme ? '<span class="badge badge-emerald">已完成</span>' : ''}
+              </div>
+              <div class="accordion-meta">
+                <span>${masteredCount} / ${t.cards.length} 已掌握</span>
+                <span>${isOpen ? '▾' : '▸'}</span>
+              </div>
+            </button>
+            <div class="accordion-body ${isOpen ? '' : 'hidden'}">
+              ${cardsToRender.map(c => {
+                const m = state.masteredCards.includes(c.id);
+                return `
+                  <div class="list-card ${m ? 'is-mastered' : ''}">
+                    <div class="list-card-top">
+                      <div>
+                        <div class="list-card-word">${escapeHtml(c.article)}</div>
+                        <div class="list-card-zh">${escapeHtml(c.zh)}</div>
+                      </div>
+                      <button type="button" class="btn btn-sm ${m ? 'btn-emerald' : 'btn-outline'}" style="padding:4px 9px;font-size:11px;" onclick="toggleMasterFromList('${c.id}')">
+                        ${m ? '已掌握' : '标记'}
+                      </button>
+                    </div>
+                    <div class="list-card-ex">${c.examples.map(e => `• ${escapeHtml(e)}`).join('<br>')}</div>
+                    <div class="list-card-tip">${escapeHtml(c.tip)}</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function toggleAccordion(btn) {
+      const body = btn.nextElementSibling;
+      const hidden = body.classList.toggle('hidden');
+      const arrow = btn.querySelector('.accordion-meta span:last-child');
+      if (arrow) arrow.textContent = hidden ? '▸' : '▾';
+    }
+
+    function toggleMasterFromList(cardId) {
+      const idx = state.masteredCards.indexOf(cardId);
+      if (idx === -1) state.masteredCards.push(cardId);
+      else state.masteredCards.splice(idx, 1);
+      saveState();
+      updateGlobalBadges();
+      renderListView();
+    }
+
+    // --- Modals ---
+    function openModal(title, desc, confirmLabel, onConfirm, danger = false) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-desc').textContent = desc;
+      const btn = document.getElementById('modal-confirm-btn');
+      btn.textContent = confirmLabel;
+      btn.className = danger ? 'btn btn-sm' : 'btn btn-primary btn-sm';
+      if (danger) {
+        btn.style.background = 'var(--rose)';
+        btn.style.color = '#fff';
+      } else {
+        btn.style.background = '';
+        btn.style.color = '';
+      }
+      modalCallback = onConfirm;
+      document.getElementById('confirm-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('confirm-modal').classList.add('hidden');
+      modalCallback = null;
+    }
+
+    document.getElementById('modal-confirm-btn').addEventListener('click', () => {
+      const cb = modalCallback;
+      closeModal();
+      if (cb) cb();
+    });
+
+    function openRerollModal() {
+      openModal(
+        '重新抽换主题？',
+        '当前主题的 6 道题尚未全部完成，确定放弃本轮并重新随机抽取一个主题吗？',
+        '确认重抽',
+        () => startRandomTheme(),
+        true
+      );
+    }
+
+    function openNewRoundModal() {
+      openModal(
+        '开启新一轮随机轮次？',
+        '全部主题已完成！是否清空“已完成主题”标记以重新开始随机抽题（保留已掌握的词卡记录）？',
+        '开启新一轮',
+        () => {
+          state.completedThemes = [];
+          state.session = null;
+          saveState();
+          updateGlobalBadges();
+          startRandomTheme();
+        },
+        false
+      );
+    }
+
+    function openResetModal() {
+      openModal(
+        '重置全部进度？',
+        '这将清空所有已完成的主题、已掌握的词卡标记以及提问草稿，且无法恢复。',
+        '确认重置',
+        () => {
+          state.completedThemes = [];
+          state.masteredCards = [];
+          state.drafts = {};
+          state.session = null;
+          saveState();
+          updateGlobalBadges();
+          renderPracticeView();
+          if (state.mode === 'list') renderListView();
+          showToast('已重置全部进度');
+        },
+        true
+      );
+    }
+
+    // --- Keyboard Shortcuts ---
+    document.addEventListener('keydown', (e) => {
+      const tag = document.activeElement.tagName.toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+      if (state.mode === 'list' || !state.session || state.session.showSummary) return;
+
+      if (e.code === 'Space') {
+        e.preventDefault();
+        flipCard();
+      } else if (e.code === 'ArrowRight') {
+        e.preventDefault();
+        goToCardIndex((state.session.currentIndex + 1) % state.session.cardIds.length);
+      } else if (e.code === 'ArrowLeft') {
+        e.preventDefault();
+        goToCardIndex((state.session.currentIndex - 1 + state.session.cardIds.length) % state.session.cardIds.length);
+      }
+    });
+
+    // --- Init ---
+    window.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      updateGlobalBadges();
+      switchMode(state.mode);
+    });
+  </script>
+</body>
+</html>
