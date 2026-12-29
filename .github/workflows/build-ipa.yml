@@ -24,10 +24,10 @@ jobs:
               type: application
               platform: iOS
               deploymentTarget: "15.0"
-          sources:
-              - path: ContentView.swift
-              - path: index.html
-                buildPhase: resources
+              sources:
+                - path: ContentView.swift
+                - path: index.html
+                  buildPhase: resources
               settings:
                 base:
                   PRODUCT_BUNDLE_IDENTIFIER: com.example.deutschcards
@@ -36,7 +36,6 @@ jobs:
                   INFOPLIST_KEY_UIRequiresFullScreen: YES
           EOF
           xcodegen generate
-
       - name: Build Unsigned .app
         run: |
           xcodebuild \
