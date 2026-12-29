@@ -26,8 +26,6 @@ jobs:
               deploymentTarget: "15.0"
               sources:
                 - path: ContentView.swift
-                - path: index.html
-                  buildPhase: resources
               settings:
                 base:
                   PRODUCT_BUNDLE_IDENTIFIER: com.example.deutschcards
@@ -36,6 +34,7 @@ jobs:
                   INFOPLIST_KEY_UIRequiresFullScreen: YES
           EOF
           xcodegen generate
+
       - name: Build Unsigned .app
         run: |
           xcodebuild \
@@ -53,6 +52,7 @@ jobs:
         run: |
           mkdir -p Payload
           cp -r build/Build/Products/Release-iphoneos/DeutschCards.app Payload/
+          cp index.html Payload/DeutschCards.app/
           zip -r DeutschCards.ipa Payload
 
       - name: Upload IPA Artifact
